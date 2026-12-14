@@ -1,0 +1,77 @@
+{
+  "state": "FITTED",
+  "new_real_data_fit_claim": true,
+  "main_season_use": "Retrospective reporting only; not used for parameter selection",
+  "main_expected_rows": 1092,
+  "main_training_rows": 18992,
+  "common_features": [
+    "idph_region",
+    "month",
+    "day_of_week",
+    "visits_lag1",
+    "visits_lag2",
+    "visits_lag3",
+    "visits_lag7",
+    "visits_lag14",
+    "visits_mean7",
+    "visits_mean14",
+    "visits_mean28",
+    "visits_std7",
+    "annual_sin",
+    "annual_cos",
+    "2m_temperature_mean_lag1",
+    "2m_temperature_min_lag1",
+    "2m_temperature_max_lag1",
+    "wind_chill_hours_below_0_lag1",
+    "wind_chill_hours_below_32_lag1",
+    "wbgt_mean_lag1",
+    "wbgt_min_lag1",
+    "wbgt_max_lag1"
+  ],
+  "development_folds": [
+    {
+      "name": "winter_2022_2023",
+      "start": "2022-10-01",
+      "end": "2023-03-31",
+      "train_end": "2022-09-30"
+    },
+    {
+      "name": "winter_2023_2024",
+      "start": "2023-10-01",
+      "end": "2024-03-31",
+      "train_end": "2023-09-30"
+    }
+  ],
+  "package_versions": {
+    "xgboost": "3.4.1",
+    "lightgbm": "4.7.0"
+  },
+  "candidate_selection": "Lowest mean development macro-region MAE within each family; deterministic candidate index tie-break",
+  "scope_comparison": "Identical selected parameters and features across scopes; source region rows differ",
+  "no_main_season_parameter_selection": true,
+  "panel_sha256": "95468705665858811451378a13e886542cb24bc5447efb097ba0c3c14156fe27",
+  "config": {
+    "main_start": "2025-10-01",
+    "main_end": "2026-03-31",
+    "training_cutoff": "2025-09-30",
+    "visit_delay_days": 1,
+    "weather_delay_days": 1,
+    "allow_partial_new_fit": false,
+    "trees": 120,
+    "seed": 42,
+    "development_folds": [
+      {
+        "name": "winter_2022_2023",
+        "start": "2022-10-01",
+        "end": "2023-03-31",
+        "train_end": "2022-09-30"
+      },
+      {
+        "name": "winter_2023_2024",
+        "start": "2023-10-01",
+        "end": "2024-03-31",
+        "train_end": "2023-09-30"
+      }
+    ]
+  }
+}
