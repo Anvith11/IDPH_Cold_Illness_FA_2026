@@ -1,0 +1,35 @@
+{
+  "date": "2026-12-14",
+  "task": "Repository organization and saved-evidence validation",
+  "status": "passed",
+  "saved_evidence_checks_passed": 1517,
+  "private_inputs_checked": true,
+  "panel_sha256_matches_fitted_run": true,
+  "panel_rows": 20262,
+  "training_rows_after_feature_eligibility": 18992,
+  "main_window_rows": 1092,
+  "main_window_missing_keys": 0,
+  "main_window_missing_required_values": 0,
+  "controlled_targets_match_panel": true,
+  "controlled_all_day_and_peak_metrics_reconstructed": true,
+  "earlier_baseline_metrics_reconstructed": true,
+  "development_metrics_and_candidate_selection_checked": true,
+  "notebook_code_parses": true,
+  "notebook_outputs_cleared": true,
+  "prior_features_unchanged_by_same_day_target_perturbation": true,
+  "model_refits_performed_for_packaging": false,
+  "raw_ncsa_sources_reextracted": false,
+  "analysis_1_individual_predictions_supplied": false,
+  "analysis_1_r_implementation_supplied": false,
+  "packaging_check_environment": {
+    "python": "3.12.16",
+    "pandas": "2.2.3",
+    "scikit_learn": "1.8.0"
+  },
+  "notes": [
+    "Packaging check versions are not a recovered original training environment.",
+    "Earlier 2017-2025 primary panel values match the complete panel's historical prefix within floating-point tolerance.",
+    "The four overlapping November 18 score/prediction/selection CSVs are byte-identical across archives.",
+    "No fresh performance estimate or operational readiness claim is made."
+  ]
+}

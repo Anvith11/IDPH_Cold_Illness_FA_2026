@@ -1,0 +1,188 @@
+[
+  {
+    "source": "report_work/IDPH_Nov30_Analysis_Freeze/IDPH_Nov30_Analysis_Freeze/sources/november_17th.ipynb",
+    "source_sha256": "2d1dfc9b9903afa93ca5f39fcc8c6e6871f872b9bbe935a7b98b504324b2af48",
+    "destination": "analysis_2_cold_season/notebooks/cold_season_evaluation.ipynb",
+    "action": "Cleared outputs/metadata; removed installation cells; parameterized paths only; retained model code."
+  },
+  {
+    "source": "upload/IDPH_Regional_Modeling_Checkpoint_Complete (1).ipynb",
+    "source_sha256": "65be4ef0898740bb8bccdb52f2fc41f0ff5e0baee4def65dddf5187859887875",
+    "destination": "analysis_2_cold_season/notebooks/historical_panel_preparation.ipynb",
+    "action": "Cleared outputs/metadata; removed installation cells; parameterized paths only; retained model code."
+  },
+  {
+    "source": "upload/nov_18th_idph_results(1).zip::nov_18th_idph_results/tables/controlled_model_scores.csv",
+    "source_sha256": "5e5c48822be42129460a057c9dae34e2ea4570a3c5662577b985881de0f90182",
+    "destination": "analysis_2_cold_season/results/controlled/tables/controlled_model_scores.csv",
+    "action": "Extracted once from the more complete archive."
+  },
+  {
+    "source": "upload/nov_18th_idph_results(1).zip::nov_18th_idph_results/tables/controlled_peak_scores.csv",
+    "source_sha256": "5f0f7a334deefbfad097ed44c1af9ceaf7550a00b67efc3d15fabbdea1cabf39",
+    "destination": "analysis_2_cold_season/results/controlled/tables/controlled_peak_scores.csv",
+    "action": "Extracted once from the more complete archive."
+  },
+  {
+    "source": "upload/nov_18th_idph_results(1).zip::nov_18th_idph_results/tables/development_scores.csv",
+    "source_sha256": "a62f1e84d8aca370024f3ac562184f54bf5d785b483e50f14f7a6487329d31a1",
+    "destination": "analysis_2_cold_season/results/controlled/tables/development_scores.csv",
+    "action": "Extracted once from the more complete archive."
+  },
+  {
+    "source": "upload/nov_18th_idph_results(1).zip::nov_18th_idph_results/tables/selected_configurations.csv",
+    "source_sha256": "af490c4a00a640de2282aaed074c50cfe1aa9b5444f17b5957b6ac114e41a80f",
+    "destination": "analysis_2_cold_season/results/controlled/tables/selected_configurations.csv",
+    "action": "Extracted once from the more complete archive."
+  },
+  {
+    "source": "upload/nov_18th_idph_results(1).zip::nov_18th_idph_results/tables/fit_log.csv",
+    "source_sha256": "02e7c5ff12191397c7bc6ce8e3bd90106a76347d3d163a18e4ba4e6235c9c7d8",
+    "destination": "analysis_2_cold_season/results/controlled/tables/fit_log.csv",
+    "action": "Extracted once from the more complete archive."
+  },
+  {
+    "source": "upload/nov_18th_idph_results(1).zip::nov_18th_idph_results/tables/controlled_model_predictions.csv",
+    "source_sha256": "c0c43b354718c18fc01f637e3c19a0e8dcf26273e908724ef77654355a2b01b7",
+    "destination": "data/private/results/controlled/tables/controlled_model_predictions.csv",
+    "action": "Extracted once from the more complete archive."
+  },
+  {
+    "source": "upload/nov_18th_idph_results(1).zip::nov_18th_idph_results/tables/development_predictions.csv",
+    "source_sha256": "bb16727e291547adf2c852b7ba78b72f133bc157c7e9330c56adac5b09e4ee14",
+    "destination": "data/private/results/controlled/tables/development_predictions.csv",
+    "action": "Extracted once from the more complete archive."
+  },
+  {
+    "source": "upload/nov_18th_idph_results(1).zip::nov_18th_idph_results/tables/main_eligibility.csv",
+    "source_sha256": "f1e028c8d314af2445a91687bb66113c582c986131e9f426d1205d73d39f0945",
+    "destination": "data/private/results/controlled/tables/main_eligibility.csv",
+    "action": "Extracted once from the more complete archive."
+  },
+  {
+    "source": "upload/nov_18th_idph_results(1).zip::nov_18th_idph_results/tables/winter_2022_2023_eligibility.csv",
+    "source_sha256": "66d262e4dff51d37165e9b33a84ba8bc1f5810beccf4df2159030031fb4c0f44",
+    "destination": "data/private/results/controlled/tables/winter_2022_2023_eligibility.csv",
+    "action": "Extracted once from the more complete archive."
+  },
+  {
+    "source": "upload/nov_18th_idph_results(1).zip::nov_18th_idph_results/tables/winter_2023_2024_eligibility.csv",
+    "source_sha256": "31d5ad4caf5466a8b258cbd61ae784bbdd9dfa90e56df2876135da771a747606",
+    "destination": "data/private/results/controlled/tables/winter_2023_2024_eligibility.csv",
+    "action": "Extracted once from the more complete archive."
+  },
+  {
+    "source": "report_work/IDPH_Nov30_Analysis_Freeze/IDPH_Nov30_Analysis_Freeze/sources/new_shared_model_scores.csv",
+    "source_sha256": "e1bc18b93e133540a221f3445e9d13e1204fae5316c4ee41ea2023330acae077",
+    "destination": "analysis_2_cold_season/results/baselines/new_shared_model_scores.csv",
+    "action": "Earlier baseline settings; distinct from controlled settings."
+  },
+  {
+    "source": "report_work/IDPH_Nov30_Analysis_Freeze/IDPH_Nov30_Analysis_Freeze/sources/new_shared_model_predictions.csv",
+    "source_sha256": "70e8d9efc7866226393ab684b760a1ab56a75e6047aadc7fbe75b26da0eea58b",
+    "destination": "data/private/results/baselines/new_shared_model_predictions.csv",
+    "action": "Private daily actual/predicted pairs for the earlier baselines."
+  },
+  {
+    "source": "report_work/figures/figure1_daily_regions.png",
+    "source_sha256": "2a35960698f644f03c48968e9722cc9658e687c1668235cc431b05c7704654e0",
+    "destination": "analysis_2_cold_season/results/figures/regional_daily.png",
+    "action": "Selected report figure generated from controlled saved outputs; no refit."
+  },
+  {
+    "source": "report_work/figures/figure2_westchester_january.png",
+    "source_sha256": "4c66523c53bad6d999903549411e6731f6978e01d7c7fe6febb18b8bf8344a3f",
+    "destination": "analysis_2_cold_season/results/figures/westchester_january.png",
+    "action": "Selected report figure generated from controlled saved outputs; no refit."
+  },
+  {
+    "source": "report_work/figures/figure3_westchester_scope.png",
+    "source_sha256": "9a1c46535569506f66f5f0ff4f82604a91b80e94149bed99a56e946bba1925c9",
+    "destination": "analysis_2_cold_season/results/figures/westchester_scope.png",
+    "action": "Selected report figure generated from controlled saved outputs; no refit."
+  },
+  {
+    "source": "upload/R_model_year_results.csv",
+    "source_sha256": "9e7d91412e611a43753969d4a02ae5443503f8815ac82ccf96acc5e5feb38eb6",
+    "destination": "analysis_1_weather/results/R_model_year_results.csv",
+    "action": "Iffat-supplied score summary; not independent prediction reconstruction. Line endings normalized to LF; values unchanged."
+  },
+  {
+    "source": "report_work/figures/figure0_weather_comparison.png",
+    "source_sha256": "d53216f5ef83a24f5a926c811b0e53dfde118188807af5feab8f9f9a5464bb39",
+    "destination": "analysis_1_weather/results/weather_comparison.png",
+    "action": "Recreated from Iffat score summary; original R plotting code pending."
+  },
+  {
+    "source": "upload/county_to_idph_region_lookup.csv",
+    "source_sha256": "e4b27ce01948613f4b487b7ea1c46cd4fd7ba7035ce1ca687172083b9f81d66b",
+    "destination": "data/reference/county_to_idph_region_lookup.csv",
+    "action": "Retained mapping keys and region only; confidence diagnostics are in the private input copy."
+  },
+  {
+    "source": "upload/county_to_idph_region_lookup.csv",
+    "source_sha256": "e4b27ce01948613f4b487b7ea1c46cd4fd7ba7035ce1ca687172083b9f81d66b",
+    "destination": "data/private/reference/county_to_idph_region_lookup_full.csv",
+    "action": "Original lookup including confidence diagnostics."
+  },
+  {
+    "source": "upload/idph_regional_daily_2017_2026.csv",
+    "source_sha256": "95468705665858811451378a13e886542cb24bc5447efb097ba0c3c14156fe27",
+    "destination": "data/private/panels/idph_regional_daily_2017_2026.csv",
+    "action": "Canonical complete panel, unchanged bytes."
+  },
+  {
+    "source": "upload/cold_illness_county_daily_2017_2024.parquet",
+    "source_sha256": "51053bc41a815ddc6431eced084d08da17a3c0ffb331419831c2ec1bfb221fed",
+    "destination": "data/private/legacy/cold_illness_county_daily_2017_2025.parquet",
+    "action": "Corrected filename only; retained distinct historical county-level feature cache."
+  },
+  {
+    "source": "upload/cold_illness_idph_region_daily_2017_2024.parquet",
+    "source_sha256": "990a6a94e6f36a0804fa7e8bf4225ebfab107bd061f63ff972a63d45a70d0c19",
+    "destination": "data/private/legacy/cold_illness_idph_region_daily_2017_2025.parquet",
+    "action": "Corrected filename only; earlier regional features differ from final panel."
+  },
+  {
+    "source": "upload/CHIME_Midpoint_Results(1).zip",
+    "source_sha256": "08c404b0e5ffd7dc871c9cf5778dc2b32b6f6baad69168dd6f8494cee9869f0b",
+    "destination": "data/private/historical/CHIME_Midpoint_Results.zip",
+    "action": "One historical dependency archive; not duplicated in the public results."
+  },
+  {
+    "source": "upload/idph_regional_daily_2017_2025.parquet",
+    "source_sha256": "502c426f031564406c2aaa577ac29183395604ae77b6a5882d9ba05fe6789582",
+    "destination": null,
+    "action": "All 19,722 keys and numeric values match the historical prefix of the canonical 2026 panel within floating-point tolerance; omitted redundant copy."
+  },
+  {
+    "source": "upload/Daily_Climate_Features_Regional_Modeling (2) (2).ipynb",
+    "source_sha256": "acaf7af3dad5b6445de7e682a8419bd0bc5ff23afe58a72aacbb947528827b25",
+    "destination": null,
+    "action": "Earlier exploratory workflow; final panel preparation and evaluation are the supported entry points."
+  },
+  {
+    "source": "upload/IDPH_CHIME_Midpoint_Expanded_Modeling (1) (1).ipynb",
+    "source_sha256": "2b77399558c39c077d988d220db86ba64322764c58741c026d374232d7232fc7",
+    "destination": null,
+    "action": "Midpoint experiment history, not the final selected cold-season workflow; original remains in supplied files."
+  },
+  {
+    "source": "upload/IDPH_Cold_Season_Audit_and_Baselines (1).ipynb",
+    "source_sha256": "553dc03fa5f5ad148c8642e5610589298d41719f9844f29cf849ec38e06c73bf",
+    "destination": null,
+    "action": "Earlier audit/rebuild stage superseded by the recovered final notebook, which contains panel extension and final experiments."
+  },
+  {
+    "source": "upload/NOV_18TH_IDPH(1).zip",
+    "source_sha256": "9085e364f25d89c87e95d7cd37fb8c26f1b48cd4ceeee44c4c57dbdf40f3f22f",
+    "destination": null,
+    "action": "Overlapping score, prediction, peak and selection CSVs are byte-identical to the complete results archive; only its unique status metadata was retained."
+  },
+  {
+    "source": "upload/_RWelcome.rmd",
+    "source_sha256": "b7a2a399189f93cf2c06ed98b4496f25cfb43e35c9eb9937c712662fbae8d2ea",
+    "destination": null,
+    "action": "RStudio orientation material, not Analysis 1 implementation."
+  }
+]
