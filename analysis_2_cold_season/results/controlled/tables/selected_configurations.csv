@@ -1,0 +1,6 @@
+model,candidate,macro_region_MAE,parameters
+Extra Trees,0,1.7430624990964814,"{""min_samples_leaf"": 3, ""n_estimators"": 120}"
+LightGBM,0,1.7831163758832997,"{""learning_rate"": 0.05, ""min_child_samples"": 20, ""n_estimators"": 120, ""num_leaves"": 15}"
+Random Forest,0,1.786480990055432,"{""min_samples_leaf"": 3, ""n_estimators"": 120}"
+Ridge,0,1.8070505193507782,"{""alpha"": 1.0}"
+XGBoost,1,1.743327878296203,"{""learning_rate"": 0.05, ""max_depth"": 5, ""n_estimators"": 120}"
