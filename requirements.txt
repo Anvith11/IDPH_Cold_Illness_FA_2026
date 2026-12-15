@@ -1,0 +1,14 @@
+# Compatibility requirements; not a recovered historical lockfile.
+numpy>=1.26
+pandas>=2.2
+matplotlib>=3.8
+scipy>=1.11
+scikit-learn>=1.4
+pyarrow>=15
+xgboost>=2
+lightgbm>=4
+ipython>=8
+ipykernel>=6
+jupyterlab>=4
+nbconvert>=7
+nbformat>=5

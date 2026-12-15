@@ -1,0 +1,34 @@
+# Private input and generated-output locations
+/data/private/
+/run_outputs/
+/output/
+/outputs/
+/source/
+
+# Never add health panels, daily actual/predicted exports, or input archives implicitly
+*.parquet
+*.zip
+*regional_daily_*.csv
+*regional_health_*.csv
+*controlled_model_predictions.csv
+*development_predictions.csv
+*new_shared_model_predictions.csv
+*backtest_predictions.csv
+*retrospective_2025_predictions.csv
+
+# Environments, credentials, and caches
+.env
+.env.*
+!.env.example
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.DS_Store
+__MACOSX/
+*.pem
+*.key
+*.RData
+.Rhistory
+.Rproj.user/
